@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dream Travel Destinations</title>
+<style>
+  /* Background with light overlay */
+  body, html {
+    margin: 0; padding: 0; height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('background.jpg') no-repeat center center fixed;
+    background-size: cover;
+    overflow-x: hidden;
+    color: #333; /* default body text color */
+  }
+
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255,255,255,0.18);
+    z-index: -1;
+  }
+
+  main {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 3rem 3rem; /* Reduced side padding */
+    background: rgba(255,255,255,0.75);
+    border-radius: 14px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.15);
+  }
+
+  /* Main Heading */
+  h1 {
+    font-size: 2.8rem;
+    text-align: center;
+    color: #1D3557; /* deep navy */
+    margin-bottom: 0.4rem;
+    font-weight: bold;
+  }
+
+  /* Subtitle */
+  p.subtitle {
+    text-align: center;
+    font-size: 1.3rem;
+    color: #0077b6; /* travel blue */
+    margin-bottom: 2rem;
+  }
+
+  /* Section heading */
+  h2 {
+    color: #E76F51; /* warm orange */
+    margin-bottom: 0.8rem;
+    border-bottom: 2px solid #f4a261; /* soft accent */
+    padding-bottom: 0.3rem;
+    font-weight: 700;
+  }
+
+  section {
+    margin-bottom: 2rem;
+  }
+
+  ol, ul {
+    font-weight: 500;
+    line-height: 1.6;
+    color: #333;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.85);
+  }
+
+  th, td {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    text-align: center;
+    color: #333;
+  }
+
+  th {
+    background: #1D3557;
+    color: #fff;
+  }
+
+  img {
+    border-radius: 10px;
+    width: 200px;
+    margin: 0.7rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    border: 2px solid #fff;
+  }
+
+  .dropzone {
+    margin-top: 1rem;
+    padding: 1rem;
+    border: 2px dashed #0077b6;
+    border-radius: 10px;
+    text-align: center;
+    color: #0077b6;
+    background: rgba(255,255,255,0.6);
+    font-weight: 600;
+  }
+
+  form label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #1D3557;
+  }
+
+  select, input[type="date"], input[type="range"] {
+    width: 100%;
+    padding: 0.4rem;
+    margin-top: 0.3rem;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    background: #fff;
+    color: #333;
+  }
+
+  .audio-player, .video-player {
+    display: block;
+    margin: 1.5rem auto;
+    border-radius: 10px;
+    width: 90%;
+  }
+
+  footer {
+    text-align: center;
+    padding: 1rem;
+    background: rgba(255,255,255,0.85);
+    color: #1D3557;
+    font-weight: bold;
+    border-top: 3px solid #E76F51;
+    border-radius: 0 0 14px 14px;
+  }
+</style>
+</head>
+<body>
+  <main>
+    <h1>Dream Travel Destinations</h1>
+    <p class="subtitle">Explore stunning locations with vibrant colors</p>
+
+    <section>
+      <h2>Top 5 Destinations</h2>
+      <ol>
+        <li>Zhangye Danxia, China</li>
+        <li>Huacachina Oasis, Peru</li>
+        <li>Masoala National Park, Madagascar</li>
+        <li>Albanian Riviera, Albania</li>
+        <li>Sikkim, India</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Activities to Enjoy</h2>
+      <ul>
+        <li>Hike through surreal rainbow‑colored rock formations at sunrise.</li>
+        <li>Sandboard and ride dune buggies across massive golden dunes.</li>
+        <li>Trek lush rainforests and snorkel in crystal‑clear coastal waters.</li>
+        <li>Swim on hidden beaches and explore scenic coastal towns.</li>
+        <li>Trek to Himalayan viewpoints and visit peaceful Buddhist monasteries.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Compare Destinations</h2>
+      <table>
+        <tr><th>Place</th><th>Best Time</th><th>Budget</th><th>Rating</th></tr>
+        <tr><td>Rainbow Mountains</td><td>June – September</td><td>$115 – $135</td><td>★★★★★</td></tr>
+        <tr><td>Huacachina Oasis</td><td>Year-round</td><td>$180 – $250</td><td>★★★★☆</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Images Gallery</h2>
+      <img src="Img1.avif" draggable="true" alt="Kyoto">
+      <img src="Img2.jpeg" draggable="true" alt="Banff">
+      <img src="Img3.jpeg" draggable="true" alt="Santorini">
+      <div class="dropzone">Drop your favorite destination image here!</div>
+    </section>
+
+    <section>
+      <h2>Plan Your Visit</h2>
+      <form>
+        <label for="season">Preferred season:</label>
+        <select id="season">
+          <option>Spring</option><option>Summer</option><option>Autumn</option><option>Winter</option>
+        </select>
+
+        <label for="tripdate">Planned date:</label>
+        <input type="date" id="tripdate">
+
+        <label for="budget">Budget: <span id="budget-value">2400</span>$</label>
+        <input type="range" min="1000" max="5000" step="100" value="2400" id="budget"
+          oninput="document.getElementById('budget-value').textContent=this.value;">
+      </form>
+    </section>
+
+    <section>
+      <h2>Travel Music & Video</h2>
+
+      <!-- Travel-themed background audio -->
+      <audio controls loop class="audio-player">
+        <source src="audio.mp3.mp3" type="audio/mp3">
+        Your browser does not support the audio element.
+      </audio>
+
+      <!-- Scenic travel destination video -->
+      <video controls class="video-player">
+        <source src="video.mp4.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2025 Creative Travel Dreams
+  </footer>
+</body>
+</html>
